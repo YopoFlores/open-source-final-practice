@@ -1,0 +1,9 @@
+package com.apuwinery.platform.u202412124.winery.application.queries;
+
+/**
+ * Query to get all wine batches.
+ *
+ * @author Juan Diego Flores Rios
+ */
+public record GetAllWineBatchesQuery() {
+}

@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="PlatformApplication" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.company.platform.u202412124.PlatformApplication" />
+    <module name="platform-template" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
